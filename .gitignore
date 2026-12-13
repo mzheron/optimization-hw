@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw datasets
+data/*.tar.gz
+data/*.csv
+
+# Temporary files
+*.tmp
+*.swp
+
+# LaTeX build files
+*.aux
+*.out
+*.toc
+*.synctex.gz
+paper/*.log
+
+# Operating system files
+.DS_Store

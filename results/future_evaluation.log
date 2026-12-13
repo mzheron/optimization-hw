@@ -1,0 +1,103 @@
+
+===== HOUR 162 =====
+Matched workloads: 60549/60696 (99.76%)
+
+--- RHO 1.50 ---
+historical       | past=   0.000% | future=   0.000% | future gap= 121.324%
+ffd              | past=  25.107% | future=   5.229% | future gap= 109.752%
+bfd              | past=  27.660% | future=   9.841% | future gap=  99.545%
+cpu_balance      | past=  53.553% | future=  41.401% | future gap=  29.693%
+cache_aware      | past=  56.096% | future=  43.618% | future gap=  24.788%
+multi_resource   | past=  64.486% | future=  53.363% | future gap=   3.219%
+local_search     | past=  64.486% | future=  53.363% | future gap=   3.219%
+
+--- RHO 1.85 ---
+historical       | past=   0.000% | future=   0.000% | future gap= 121.324%
+ffd              | past=  10.518% | future= -14.105% | future gap= 152.542%
+bfd              | past=  15.169% | future=  -6.401% | future gap= 135.492%
+cpu_balance      | past=  53.553% | future=  41.401% | future gap=  29.693%
+cache_aware      | past=  56.334% | future=  43.950% | future gap=  24.052%
+multi_resource   | past=  64.501% | future=  53.377% | future gap=   3.189%
+local_search     | past=  64.501% | future=  53.377% | future gap=   3.189%
+
+===== HOUR 168 =====
+Matched workloads: 60445/60665 (99.64%)
+
+--- RHO 1.50 ---
+historical       | past=   0.000% | future=   0.000% | future gap=  89.249%
+ffd              | past= -13.268% | future= -12.489% | future gap= 112.883%
+bfd              | past=  -9.925% | future=  -9.939% | future gap= 108.058%
+cpu_balance      | past=  32.921% | future=  33.625% | future gap=  25.614%
+cache_aware      | past=  40.079% | future=  40.643% | future gap=  12.332%
+multi_resource   | past=  46.324% | future=  46.312% | future gap=   1.604%
+local_search     | past=  46.324% | future=  46.312% | future gap=   1.604%
+
+--- RHO 1.85 ---
+historical       | past=   0.000% | future=   0.000% | future gap=  89.249%
+ffd              | past= -36.783% | future= -35.317% | future gap= 156.085%
+bfd              | past= -30.202% | future= -29.819% | future gap= 145.682%
+cpu_balance      | past=  32.921% | future=  33.625% | future gap=  25.614%
+cache_aware      | past=  40.136% | future=  40.791% | future gap=  12.052%
+multi_resource   | past=  46.363% | future=  46.380% | future gap=   1.475%
+local_search     | past=  46.363% | future=  46.380% | future gap=   1.475%
+
+===== HOUR 180 =====
+Matched workloads: 60859/61000 (99.77%)
+
+--- RHO 1.50 ---
+historical       | past=   0.000% | future=   0.000% | future gap= 169.477%
+ffd              | past=  30.869% | future=  23.149% | future gap= 107.096%
+bfd              | past=  32.866% | future=  26.332% | future gap=  98.518%
+cpu_balance      | past=  56.328% | future=  51.259% | future gap=  31.347%
+cache_aware      | past=  59.480% | future=  54.291% | future gap=  23.176%
+multi_resource   | past=  66.056% | future=  61.736% | future gap=   3.113%
+local_search     | past=  66.056% | future=  61.736% | future gap=   3.113%
+
+--- RHO 1.85 ---
+historical       | past=   0.000% | future=   0.000% | future gap= 169.477%
+ffd              | past=  16.693% | future=   7.062% | future gap= 150.446%
+bfd              | past=  20.952% | future=  13.304% | future gap= 133.627%
+cpu_balance      | past=  56.328% | future=  51.259% | future gap=  31.347%
+cache_aware      | past=  59.122% | future=  54.151% | future gap=  23.553%
+multi_resource   | past=  66.087% | future=  61.753% | future gap=   3.067%
+local_search     | past=  66.087% | future=  61.753% | future gap=   3.067%
+
+===== HOUR 186 =====
+Matched workloads: 60709/60857 (99.76%)
+
+--- RHO 1.50 ---
+historical       | past=   0.000% | future=   0.000% | future gap= 175.504%
+ffd              | past=  16.230% | future=  24.334% | future gap= 108.464%
+bfd              | past=  18.521% | future=  25.913% | future gap= 104.112%
+cpu_balance      | past=  48.283% | future=  53.065% | future gap=  29.307%
+cache_aware      | past=  52.816% | future=  56.995% | future gap=  18.482%
+multi_resource   | past=  59.830% | future=  62.990% | future gap=   1.964%
+local_search     | past=  59.830% | future=  62.990% | future gap=   1.964%
+
+--- RHO 1.85 ---
+historical       | past=   0.000% | future=   0.000% | future gap= 175.504%
+ffd              | past=  -1.517% | future=   8.348% | future gap= 152.505%
+bfd              | past=   3.834% | future=  12.683% | future gap= 140.562%
+cpu_balance      | past=  48.283% | future=  53.065% | future gap=  29.307%
+cache_aware      | past=  53.025% | future=  57.216% | future gap=  17.872%
+multi_resource   | past=  59.860% | future=  63.021% | future gap=   1.879%
+local_search     | past=  59.860% | future=  63.021% | future gap=   1.879%
+
+===== MEAN RESULTS =====
+
+                     coverage  past_reduction_pct  future_reduction_pct  reduction_loss_pp  future_bound_gap_pct  future_cache_std  future_bw_std
+rho  algorithm                                                                                                                                   
+1.50 bfd               0.9973             17.2805               13.0367             4.2437              102.5582            4.2095         4.4694
+     cache_aware       0.9973             52.1177               48.8865             3.2312               19.6943            0.7893         3.0387
+     cpu_balance       0.9973             47.7711               44.8375             2.9337               28.9903            1.8292         3.0725
+     ffd               0.9973             14.7345               10.0556             4.6789              109.5488            4.2285         4.7324
+     historical        0.9973              0.0000                0.0000             0.0000              138.8885            3.7915         6.0004
+     local_search      0.9973             59.1737               56.1002             3.0736                2.4751            0.7952         1.7179
+     multi_resource    0.9973             59.1737               56.1002             3.0736                2.4751            0.7952         1.7179
+1.85 bfd               0.9973              2.4383               -2.5586             4.9969              138.8406            4.9126         5.0991
+     cache_aware       0.9973             52.1543               49.0269             3.1275               19.3824            0.7799         3.0234
+     cpu_balance       0.9973             47.7711               44.8375             2.9337               28.9903            1.8292         3.0725
+     ffd               0.9973             -2.7722               -8.5029             5.7307              152.8947            5.0119         5.4824
+     historical        0.9973              0.0000                0.0000             0.0000              138.8885            3.7915         6.0004
+     local_search      0.9973             59.2028               56.1327             3.0701                2.4023            0.7800         1.7178
+     multi_resource    0.9973             59.2028               56.1327             3.0701                2.4023            0.7800         1.7177

@@ -1,0 +1,81 @@
+Compiling scheduling kernel...
+Compilation complete.
+
+===== HOUR 162 | RHO 1.50 =====
+historical       J=   201959.97 | LB gap= 221.73% | reduction=   0.00% | feasible=False | time=0.000s
+ffd              J=   151492.74 | LB gap= 141.34% | reduction=  24.99% | feasible=True | time=0.044s
+bfd              J=   146335.88 | LB gap= 133.12% | reduction=  27.54% | feasible=True | time=0.736s
+cpu_balance      J=    93844.00 | LB gap=  49.50% | reduction=  53.53% | feasible=True | time=0.885s
+cache_aware      J=    88644.10 | LB gap=  41.21% | reduction=  56.11% | feasible=True | time=0.873s
+multi_resource   J=    71733.80 | LB gap=  14.28% | reduction=  64.48% | feasible=True | time=0.866s
+
+===== HOUR 162 | RHO 1.85 =====
+historical       J=   201959.97 | LB gap= 221.73% | reduction=   0.00% | feasible=True | time=0.000s
+ffd              J=   180998.74 | LB gap= 188.34% | reduction=  10.38% | feasible=True | time=0.035s
+bfd              J=   171618.11 | LB gap= 173.40% | reduction=  15.02% | feasible=True | time=0.718s
+cpu_balance      J=    93844.00 | LB gap=  49.50% | reduction=  53.53% | feasible=True | time=0.898s
+cache_aware      J=    88153.38 | LB gap=  40.43% | reduction=  56.35% | feasible=True | time=0.868s
+multi_resource   J=    71702.79 | LB gap=  14.23% | reduction=  64.50% | feasible=True | time=0.875s
+
+===== HOUR 168 | RHO 1.50 =====
+historical       J=   121480.04 | LB gap=  96.80% | reduction=   0.00% | feasible=False | time=0.000s
+ffd              J=   137627.10 | LB gap= 122.95% | reduction= -13.29% | feasible=True | time=0.044s
+bfd              J=   133569.30 | LB gap= 116.38% | reduction=  -9.95% | feasible=True | time=0.741s
+cpu_balance      J=    81478.10 | LB gap=  31.99% | reduction=  32.93% | feasible=True | time=0.883s
+cache_aware      J=    72752.52 | LB gap=  17.86% | reduction=  40.11% | feasible=True | time=0.895s
+multi_resource   J=    65187.06 | LB gap=   5.60% | reduction=  46.34% | feasible=True | time=0.871s
+
+===== HOUR 168 | RHO 1.85 =====
+historical       J=   121480.04 | LB gap=  96.80% | reduction=   0.00% | feasible=True | time=0.000s
+ffd              J=   166199.81 | LB gap= 169.24% | reduction= -36.81% | feasible=True | time=0.037s
+bfd              J=   158229.14 | LB gap= 156.33% | reduction= -30.25% | feasible=True | time=0.733s
+cpu_balance      J=    81478.10 | LB gap=  31.99% | reduction=  32.93% | feasible=True | time=0.889s
+cache_aware      J=    72682.65 | LB gap=  17.74% | reduction=  40.17% | feasible=True | time=0.861s
+multi_resource   J=    65139.00 | LB gap=   5.52% | reduction=  46.38% | feasible=True | time=0.849s
+
+===== HOUR 180 | RHO 1.50 =====
+historical       J=   254428.91 | LB gap= 230.03% | reduction=   0.00% | feasible=False | time=0.000s
+ffd              J=   175970.81 | LB gap= 128.26% | reduction=  30.84% | feasible=True | time=0.044s
+bfd              J=   171053.23 | LB gap= 121.88% | reduction=  32.77% | feasible=True | time=0.760s
+cpu_balance      J=   111207.50 | LB gap=  44.25% | reduction=  56.29% | feasible=True | time=0.892s
+cache_aware      J=   103202.23 | LB gap=  33.87% | reduction=  59.44% | feasible=True | time=0.878s
+multi_resource   J=    86359.35 | LB gap=  12.02% | reduction=  66.06% | feasible=True | time=0.874s
+
+===== HOUR 180 | RHO 1.85 =====
+historical       J=   254428.91 | LB gap= 230.03% | reduction=   0.00% | feasible=True | time=0.000s
+ffd              J=   212198.77 | LB gap= 175.25% | reduction=  16.60% | feasible=True | time=0.038s
+bfd              J=   201279.09 | LB gap= 161.09% | reduction=  20.89% | feasible=True | time=0.738s
+cpu_balance      J=   111207.50 | LB gap=  44.25% | reduction=  56.29% | feasible=True | time=0.902s
+cache_aware      J=   104029.23 | LB gap=  34.94% | reduction=  59.11% | feasible=True | time=0.878s
+multi_resource   J=    86280.49 | LB gap=  11.92% | reduction=  66.09% | feasible=True | time=0.857s
+
+===== HOUR 186 | RHO 1.50 =====
+historical       J=   166990.53 | LB gap= 167.77% | reduction=   0.00% | feasible=False | time=0.000s
+ffd              J=   139674.95 | LB gap= 123.97% | reduction=  16.36% | feasible=True | time=0.043s
+bfd              J=   135831.75 | LB gap= 117.80% | reduction=  18.66% | feasible=True | time=0.753s
+cpu_balance      J=    86181.82 | LB gap=  38.19% | reduction=  48.39% | feasible=True | time=0.887s
+cache_aware      J=    78641.32 | LB gap=  26.10% | reduction=  52.91% | feasible=True | time=0.881s
+multi_resource   J=    66882.25 | LB gap=   7.24% | reduction=  59.95% | feasible=True | time=0.874s
+
+===== HOUR 186 | RHO 1.85 =====
+historical       J=   166990.53 | LB gap= 167.77% | reduction=   0.00% | feasible=True | time=0.000s
+ffd              J=   169205.45 | LB gap= 171.32% | reduction=  -1.33% | feasible=True | time=0.036s
+bfd              J=   160393.08 | LB gap= 157.19% | reduction=   3.95% | feasible=True | time=0.740s
+cpu_balance      J=    86181.82 | LB gap=  38.19% | reduction=  48.39% | feasible=True | time=0.900s
+cache_aware      J=    78266.87 | LB gap=  25.50% | reduction=  53.13% | feasible=True | time=0.879s
+multi_resource   J=    66832.17 | LB gap=   7.16% | reduction=  59.98% | feasible=True | time=0.854s
+
+===== FEASIBLE SOLUTIONS =====
+                       objective  bound_gap_pct  improvement_pct  cpu_std_pct  cache_std  bw_std  runtime_sec
+rho  algorithm                                                                                               
+1.50 bfd             146697.5411       122.2961          17.2548      72.7947     4.6513  4.2550       0.7477
+     cache_aware      85810.0429        29.7600          52.1410      17.4337     0.6870  2.9994       0.8818
+     cpu_balance      93177.8543        40.9835          47.7862       2.8916     2.0247  3.0128       0.8867
+     ffd             151191.3995       129.1286          14.7228      68.5017     4.6732  4.4875       0.0437
+     multi_resource   72540.6145         9.7855          59.2066      25.4378     0.6914  1.5900       0.8712
+1.85 bfd             172879.8566       161.9999           2.4033      91.0129     5.4294  4.8205       0.7323
+     cache_aware      85783.0337        29.6544          52.1909      20.1879     0.6761  2.9967       0.8716
+     cpu_balance      93177.8543        40.9835          47.7862       2.8916     2.0247  3.0128       0.8974
+     ffd             182150.6922       176.0376          -2.7905      85.6560     5.5388  5.1600       0.0363
+     historical      186214.8634       179.0810           0.0000      32.8735     4.1698  6.2320       0.0000
+     multi_resource   72488.6112         9.7081          59.2356      27.9182     0.6766  1.5874       0.8588

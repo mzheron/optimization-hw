@@ -1,0 +1,10 @@
+Total records: 4015763787
+Malformed records: 0
+Missing container IDs: 213791
+Identified records: 4015549996
+Complete counter records: 1284390743
+Valid counter records: 1284390308
+Unique containers: 67437
+Profiled containers: 62160
+Zero MPKI records: 652686629
+Zero bandwidth records: 566902045

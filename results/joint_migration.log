@@ -1,0 +1,262 @@
+Compiling migration kernel...
+
+===== HOUR 162 | CPU WEIGHT 0.05 =====
+Budget=     0 | Moves=     0 | CPU std=32.969 | Pressure reduction=0.000% | Joint gap=169.696%
+Budget=    60 | Moves=    60 | CPU std=32.742 | Pressure reduction=19.591% | Joint gap=119.810%
+Budget=   303 | Moves=   303 | CPU std=32.770 | Pressure reduction=39.766% | Joint gap=68.312%
+Budget=   606 | Moves=   606 | CPU std=32.384 | Pressure reduction=47.065% | Joint gap=49.051%
+Budget=  1213 | Moves=  1213 | CPU std=31.920 | Pressure reduction=53.376% | Joint gap=31.757%
+Budget=  1820 | Moves=  1820 | CPU std=31.348 | Pressure reduction=56.882% | Joint gap=21.977%
+Budget=  3034 | Moves=  3034 | CPU std=30.282 | Pressure reduction=60.619% | Joint gap=11.523%
+Budget=  4552 | Moves=  4552 | CPU std=29.309 | Pressure reduction=62.732% | Joint gap=5.581%
+Budget=  6069 | Moves=  6069 | CPU std=28.565 | Pressure reduction=63.631% | Joint gap=3.050%
+Budget=  9104 | Moves=  9104 | CPU std=26.971 | Pressure reduction=64.152% | Joint gap=1.577%
+Budget= 12139 | Moves= 12139 | CPU std=25.159 | Pressure reduction=64.269% | Joint gap=1.217%
+Budget= 18208 | Moves= 18208 | CPU std=21.795 | Pressure reduction=64.347% | Joint gap=0.922%
+Budget= 30348 | Moves= 30348 | CPU std=14.782 | Pressure reduction=64.378% | Joint gap=0.689%
+Budget= 60696 | Moves= 47646 | CPU std=6.039 | Pressure reduction=64.388% | Joint gap=0.557%
+Sweep runtime: 37.790s
+
+===== HOUR 162 | CPU WEIGHT 0.20 =====
+Budget=     0 | Moves=     0 | CPU std=32.969 | Pressure reduction=0.000% | Joint gap=144.958%
+Budget=    60 | Moves=    60 | CPU std=32.736 | Pressure reduction=19.591% | Joint gap=102.920%
+Budget=   303 | Moves=   303 | CPU std=32.725 | Pressure reduction=39.766% | Joint gap=59.549%
+Budget=   606 | Moves=   606 | CPU std=32.299 | Pressure reduction=47.075% | Joint gap=43.254%
+Budget=  1213 | Moves=  1213 | CPU std=31.734 | Pressure reduction=53.396% | Joint gap=28.592%
+Budget=  1820 | Moves=  1820 | CPU std=30.962 | Pressure reduction=56.900% | Joint gap=20.257%
+Budget=  3034 | Moves=  3034 | CPU std=29.605 | Pressure reduction=60.603% | Joint gap=11.380%
+Budget=  4552 | Moves=  4552 | CPU std=28.160 | Pressure reduction=62.705% | Joint gap=6.231%
+Budget=  6069 | Moves=  6069 | CPU std=26.757 | Pressure reduction=63.575% | Joint gap=4.000%
+Budget=  9104 | Moves=  9104 | CPU std=23.229 | Pressure reduction=64.069% | Joint gap=2.439%
+Budget= 12139 | Moves= 12139 | CPU std=19.885 | Pressure reduction=64.151% | Joint gap=1.913%
+Budget= 18208 | Moves= 18208 | CPU std=15.237 | Pressure reduction=64.206% | Joint gap=1.404%
+Budget= 30348 | Moves= 30348 | CPU std=9.706 | Pressure reduction=64.253% | Joint gap=0.974%
+Budget= 60696 | Moves= 46672 | CPU std=4.160 | Pressure reduction=64.290% | Joint gap=0.709%
+Sweep runtime: 27.647s
+
+===== HOUR 162 | CPU WEIGHT 0.70 =====
+Budget=     0 | Moves=     0 | CPU std=32.969 | Pressure reduction=0.000% | Joint gap=62.497%
+Budget=    60 | Moves=    60 | CPU std=32.731 | Pressure reduction=19.589% | Joint gap=46.618%
+Budget=   303 | Moves=   303 | CPU std=32.512 | Pressure reduction=39.745% | Joint gap=30.251%
+Budget=   606 | Moves=   606 | CPU std=31.920 | Pressure reduction=47.095% | Joint gap=23.811%
+Budget=  1213 | Moves=  1213 | CPU std=29.271 | Pressure reduction=52.450% | Joint gap=17.824%
+Budget=  1820 | Moves=  1820 | CPU std=26.901 | Pressure reduction=55.378% | Joint gap=14.132%
+Budget=  3034 | Moves=  3034 | CPU std=23.190 | Pressure reduction=58.746% | Joint gap=9.600%
+Budget=  4552 | Moves=  4552 | CPU std=19.950 | Pressure reduction=60.887% | Joint gap=6.537%
+Budget=  6069 | Moves=  6069 | CPU std=16.789 | Pressure reduction=61.915% | Joint gap=4.651%
+Budget=  9104 | Moves=  9104 | CPU std=12.691 | Pressure reduction=62.909% | Joint gap=2.764%
+Budget= 12139 | Moves= 12139 | CPU std=11.018 | Pressure reduction=63.468% | Joint gap=1.947%
+Budget= 18208 | Moves= 18208 | CPU std=7.915 | Pressure reduction=63.712% | Joint gap=1.249%
+Budget= 30348 | Moves= 30348 | CPU std=3.542 | Pressure reduction=63.921% | Joint gap=0.656%
+Budget= 60696 | Moves= 35713 | CPU std=3.293 | Pressure reduction=63.957% | Joint gap=0.611%
+Sweep runtime: 22.148s
+
+===== HOUR 168 | CPU WEIGHT 0.05 =====
+Budget=     0 | Moves=     0 | CPU std=32.955 | Pressure reduction=0.000% | Joint gap=82.529%
+Budget=    60 | Moves=    60 | CPU std=32.743 | Pressure reduction=5.661% | Joint gap=70.759%
+Budget=   303 | Moves=   303 | CPU std=32.732 | Pressure reduction=14.936% | Joint gap=53.422%
+Budget=   606 | Moves=   606 | CPU std=32.288 | Pressure reduction=21.918% | Joint gap=41.324%
+Budget=  1213 | Moves=  1213 | CPU std=31.256 | Pressure reduction=30.242% | Joint gap=27.033%
+Budget=  1819 | Moves=  1819 | CPU std=30.445 | Pressure reduction=35.105% | Joint gap=18.897%
+Budget=  3033 | Moves=  3033 | CPU std=29.452 | Pressure reduction=40.655% | Joint gap=9.754%
+Budget=  4549 | Moves=  4549 | CPU std=28.619 | Pressure reduction=43.812% | Joint gap=4.656%
+Budget=  6066 | Moves=  6066 | CPU std=28.002 | Pressure reduction=45.232% | Joint gap=2.399%
+Budget=  9099 | Moves=  9099 | CPU std=26.509 | Pressure reduction=46.085% | Joint gap=0.997%
+Budget= 12133 | Moves= 12133 | CPU std=24.456 | Pressure reduction=46.230% | Joint gap=0.685%
+Budget= 18199 | Moves= 18199 | CPU std=20.336 | Pressure reduction=46.272% | Joint gap=0.494%
+Budget= 30332 | Moves= 30332 | CPU std=13.490 | Pressure reduction=46.282% | Joint gap=0.335%
+Budget= 60665 | Moves= 44612 | CPU std=6.969 | Pressure reduction=46.289% | Joint gap=0.244%
+Sweep runtime: 42.423s
+
+===== HOUR 168 | CPU WEIGHT 0.20 =====
+Budget=     0 | Moves=     0 | CPU std=32.955 | Pressure reduction=0.000% | Joint gap=71.522%
+Budget=    60 | Moves=    60 | CPU std=32.737 | Pressure reduction=5.660% | Joint gap=61.585%
+Budget=   303 | Moves=   303 | CPU std=32.613 | Pressure reduction=14.988% | Joint gap=46.895%
+Budget=   606 | Moves=   606 | CPU std=32.028 | Pressure reduction=21.959% | Joint gap=36.625%
+Budget=  1213 | Moves=  1213 | CPU std=31.010 | Pressure reduction=30.246% | Joint gap=24.545%
+Budget=  1819 | Moves=  1819 | CPU std=29.905 | Pressure reduction=35.094% | Joint gap=17.579%
+Budget=  3033 | Moves=  3033 | CPU std=28.717 | Pressure reduction=40.640% | Joint gap=9.746%
+Budget=  4549 | Moves=  4549 | CPU std=27.423 | Pressure reduction=43.735% | Joint gap=5.390%
+Budget=  6066 | Moves=  6066 | CPU std=26.242 | Pressure reduction=45.135% | Joint gap=3.392%
+Budget=  9099 | Moves=  9099 | CPU std=22.933 | Pressure reduction=45.965% | Joint gap=1.920%
+Budget= 12133 | Moves= 12133 | CPU std=19.809 | Pressure reduction=46.103% | Joint gap=1.417%
+Budget= 18199 | Moves= 18199 | CPU std=15.446 | Pressure reduction=46.124% | Joint gap=1.014%
+Budget= 30332 | Moves= 30332 | CPU std=10.068 | Pressure reduction=46.160% | Joint gap=0.629%
+Budget= 60665 | Moves= 45728 | CPU std=5.015 | Pressure reduction=46.192% | Joint gap=0.398%
+Sweep runtime: 30.229s
+
+===== HOUR 168 | CPU WEIGHT 0.70 =====
+Budget=     0 | Moves=     0 | CPU std=32.955 | Pressure reduction=0.000% | Joint gap=34.833%
+Budget=    60 | Moves=    60 | CPU std=32.733 | Pressure reduction=5.663% | Joint gap=30.998%
+Budget=   303 | Moves=   303 | CPU std=32.306 | Pressure reduction=14.879% | Joint gap=25.306%
+Budget=   606 | Moves=   606 | CPU std=31.109 | Pressure reduction=21.379% | Joint gap=21.097%
+Budget=  1213 | Moves=  1213 | CPU std=28.119 | Pressure reduction=28.224% | Joint gap=15.905%
+Budget=  1819 | Moves=  1819 | CPU std=25.748 | Pressure reduction=32.444% | Joint gap=12.615%
+Budget=  3033 | Moves=  3033 | CPU std=22.452 | Pressure reduction=37.758% | Joint gap=8.553%
+Budget=  4549 | Moves=  4549 | CPU std=19.557 | Pressure reduction=41.103% | Joint gap=5.878%
+Budget=  6066 | Moves=  6066 | CPU std=16.781 | Pressure reduction=42.756% | Joint gap=4.242%
+Budget=  9099 | Moves=  9099 | CPU std=13.441 | Pressure reduction=44.472% | Joint gap=2.552%
+Budget= 12133 | Moves= 12133 | CPU std=11.704 | Pressure reduction=45.367% | Joint gap=1.738%
+Budget= 18199 | Moves= 18199 | CPU std=8.507 | Pressure reduction=45.619% | Joint gap=1.068%
+Budget= 30332 | Moves= 30332 | CPU std=4.648 | Pressure reduction=45.862% | Joint gap=0.506%
+Budget= 60665 | Moves= 35225 | CPU std=4.364 | Pressure reduction=45.911% | Joint gap=0.457%
+Sweep runtime: 21.215s
+
+===== HOUR 180 | CPU WEIGHT 0.05 =====
+Budget=     0 | Moves=     0 | CPU std=33.032 | Pressure reduction=0.000% | Joint gap=194.465%
+Budget=    61 | Moves=    61 | CPU std=32.804 | Pressure reduction=21.723% | Joint gap=129.259%
+Budget=   305 | Moves=   305 | CPU std=32.947 | Pressure reduction=42.641% | Joint gap=66.511%
+Budget=   610 | Moves=   610 | CPU std=32.600 | Pressure reduction=49.580% | Joint gap=46.163%
+Budget=  1220 | Moves=  1220 | CPU std=32.110 | Pressure reduction=55.340% | Joint gap=30.008%
+Budget=  1830 | Moves=  1830 | CPU std=31.623 | Pressure reduction=58.426% | Joint gap=21.618%
+Budget=  3050 | Moves=  3050 | CPU std=30.490 | Pressure reduction=61.794% | Joint gap=12.515%
+Budget=  4575 | Moves=  4575 | CPU std=29.205 | Pressure reduction=63.855% | Joint gap=6.953%
+Budget=  6100 | Moves=  6100 | CPU std=28.162 | Pressure reduction=64.872% | Joint gap=4.191%
+Budget=  9150 | Moves=  9150 | CPU std=26.785 | Pressure reduction=65.620% | Joint gap=2.113%
+Budget= 12200 | Moves= 12200 | CPU std=24.967 | Pressure reduction=65.806% | Joint gap=1.529%
+Budget= 18300 | Moves= 18300 | CPU std=22.370 | Pressure reduction=65.912% | Joint gap=1.145%
+Budget= 30500 | Moves= 30500 | CPU std=16.556 | Pressure reduction=65.959% | Joint gap=0.869%
+Budget= 61000 | Moves= 48068 | CPU std=8.165 | Pressure reduction=65.966% | Joint gap=0.725%
+Sweep runtime: 37.115s
+
+===== HOUR 180 | CPU WEIGHT 0.20 =====
+Budget=     0 | Moves=     0 | CPU std=33.032 | Pressure reduction=0.000% | Joint gap=165.789%
+Budget=    61 | Moves=    61 | CPU std=32.800 | Pressure reduction=21.723% | Joint gap=110.850%
+Budget=   305 | Moves=   305 | CPU std=32.893 | Pressure reduction=42.641% | Joint gap=58.019%
+Budget=   610 | Moves=   610 | CPU std=32.506 | Pressure reduction=49.596% | Joint gap=40.795%
+Budget=  1220 | Moves=  1220 | CPU std=31.884 | Pressure reduction=55.357% | Joint gap=27.119%
+Budget=  1830 | Moves=  1830 | CPU std=31.251 | Pressure reduction=58.401% | Joint gap=20.067%
+Budget=  3050 | Moves=  3050 | CPU std=29.773 | Pressure reduction=61.755% | Joint gap=12.262%
+Budget=  4575 | Moves=  4575 | CPU std=27.920 | Pressure reduction=63.778% | Joint gap=7.451%
+Budget=  6100 | Moves=  6100 | CPU std=26.343 | Pressure reduction=64.777% | Joint gap=4.997%
+Budget=  9150 | Moves=  9150 | CPU std=23.458 | Pressure reduction=65.524% | Joint gap=2.953%
+Budget= 12200 | Moves= 12200 | CPU std=20.393 | Pressure reduction=65.700% | Joint gap=2.218%
+Budget= 18300 | Moves= 18300 | CPU std=16.136 | Pressure reduction=65.784% | Joint gap=1.642%
+Budget= 30500 | Moves= 30500 | CPU std=11.258 | Pressure reduction=65.840% | Joint gap=1.185%
+Budget= 61000 | Moves= 48751 | CPU std=5.987 | Pressure reduction=65.879% | Joint gap=0.874%
+Sweep runtime: 27.759s
+
+===== HOUR 180 | CPU WEIGHT 0.70 =====
+Budget=     0 | Moves=     0 | CPU std=33.032 | Pressure reduction=0.000% | Joint gap=70.202%
+Budget=    61 | Moves=    61 | CPU std=32.796 | Pressure reduction=21.722% | Joint gap=49.486%
+Budget=   305 | Moves=   305 | CPU std=32.575 | Pressure reduction=42.632% | Joint gap=29.556%
+Budget=   610 | Moves=   610 | CPU std=32.047 | Pressure reduction=49.507% | Joint gap=22.905%
+Budget=  1220 | Moves=  1220 | CPU std=29.082 | Pressure reduction=54.262% | Joint gap=17.201%
+Budget=  1830 | Moves=  1830 | CPU std=26.540 | Pressure reduction=56.676% | Joint gap=13.965%
+Budget=  3050 | Moves=  3050 | CPU std=22.729 | Pressure reduction=59.629% | Joint gap=9.918%
+Budget=  4575 | Moves=  4575 | CPU std=19.363 | Pressure reduction=61.757% | Joint gap=6.959%
+Budget=  6100 | Moves=  6100 | CPU std=16.374 | Pressure reduction=62.830% | Joint gap=5.172%
+Budget=  9150 | Moves=  9150 | CPU std=12.892 | Pressure reduction=64.082% | Joint gap=3.260%
+Budget= 12200 | Moves= 12200 | CPU std=11.557 | Pressure reduction=64.837% | Joint gap=2.340%
+Budget= 18300 | Moves= 18300 | CPU std=8.738 | Pressure reduction=65.244% | Joint gap=1.509%
+Budget= 30500 | Moves= 30500 | CPU std=4.950 | Pressure reduction=65.456% | Joint gap=0.891%
+Budget= 61000 | Moves= 38205 | CPU std=4.359 | Pressure reduction=65.526% | Joint gap=0.781%
+Sweep runtime: 22.943s
+
+===== HOUR 186 | CPU WEIGHT 0.05 =====
+Budget=     0 | Moves=     0 | CPU std=32.538 | Pressure reduction=0.000% | Joint gap=146.357%
+Budget=    60 | Moves=    60 | CPU std=32.309 | Pressure reduction=15.487% | Joint gap=107.337%
+Budget=   304 | Moves=   304 | CPU std=32.469 | Pressure reduction=31.246% | Joint gap=67.788%
+Budget=   608 | Moves=   608 | CPU std=32.174 | Pressure reduction=39.324% | Joint gap=48.606%
+Budget=  1217 | Moves=  1217 | CPU std=31.570 | Pressure reduction=47.162% | Joint gap=30.296%
+Budget=  1825 | Moves=  1825 | CPU std=31.137 | Pressure reduction=51.273% | Joint gap=20.785%
+Budget=  3042 | Moves=  3042 | CPU std=30.291 | Pressure reduction=55.576% | Joint gap=10.866%
+Budget=  4564 | Moves=  4564 | CPU std=29.271 | Pressure reduction=57.951% | Joint gap=5.397%
+Budget=  6085 | Moves=  6085 | CPU std=28.516 | Pressure reduction=59.010% | Joint gap=2.945%
+Budget=  9128 | Moves=  9128 | CPU std=26.794 | Pressure reduction=59.650% | Joint gap=1.401%
+Budget= 12171 | Moves= 12171 | CPU std=25.083 | Pressure reduction=59.770% | Joint gap=1.059%
+Budget= 18257 | Moves= 18257 | CPU std=21.465 | Pressure reduction=59.840% | Joint gap=0.788%
+Budget= 30428 | Moves= 30428 | CPU std=15.000 | Pressure reduction=59.867% | Joint gap=0.580%
+Budget= 60857 | Moves= 46702 | CPU std=7.300 | Pressure reduction=59.875% | Joint gap=0.461%
+Sweep runtime: 39.523s
+
+===== HOUR 186 | CPU WEIGHT 0.20 =====
+Budget=     0 | Moves=     0 | CPU std=32.538 | Pressure reduction=0.000% | Joint gap=125.200%
+Budget=    60 | Moves=    60 | CPU std=32.305 | Pressure reduction=15.486% | Joint gap=92.313%
+Budget=   304 | Moves=   304 | CPU std=32.423 | Pressure reduction=31.245% | Joint gap=59.023%
+Budget=   608 | Moves=   608 | CPU std=32.028 | Pressure reduction=39.321% | Joint gap=42.828%
+Budget=  1217 | Moves=  1217 | CPU std=31.366 | Pressure reduction=47.162% | Joint gap=27.318%
+Budget=  1825 | Moves=  1825 | CPU std=30.599 | Pressure reduction=51.285% | Joint gap=19.191%
+Budget=  3042 | Moves=  3042 | CPU std=29.422 | Pressure reduction=55.572% | Joint gap=10.727%
+Budget=  4564 | Moves=  4564 | CPU std=27.773 | Pressure reduction=57.892% | Joint gap=6.041%
+Budget=  6085 | Moves=  6085 | CPU std=26.308 | Pressure reduction=58.915% | Joint gap=3.886%
+Budget=  9128 | Moves=  9128 | CPU std=23.334 | Pressure reduction=59.560% | Joint gap=2.284%
+Budget= 12171 | Moves= 12171 | CPU std=20.070 | Pressure reduction=59.661% | Joint gap=1.748%
+Budget= 18257 | Moves= 18257 | CPU std=15.324 | Pressure reduction=59.694% | Joint gap=1.285%
+Budget= 30428 | Moves= 30428 | CPU std=10.230 | Pressure reduction=59.741% | Joint gap=0.881%
+Budget= 60857 | Moves= 47687 | CPU std=5.670 | Pressure reduction=59.775% | Joint gap=0.642%
+Sweep runtime: 29.169s
+
+===== HOUR 186 | CPU WEIGHT 0.70 =====
+Budget=     0 | Moves=     0 | CPU std=32.538 | Pressure reduction=0.000% | Joint gap=54.676%
+Budget=    60 | Moves=    60 | CPU std=32.292 | Pressure reduction=15.496% | Joint gap=42.218%
+Budget=   304 | Moves=   304 | CPU std=32.085 | Pressure reduction=31.255% | Joint gap=29.617%
+Budget=   608 | Moves=   608 | CPU std=31.484 | Pressure reduction=39.297% | Joint gap=23.277%
+Budget=  1217 | Moves=  1217 | CPU std=29.095 | Pressure reduction=46.283% | Joint gap=16.947%
+Budget=  1825 | Moves=  1825 | CPU std=26.724 | Pressure reduction=49.603% | Joint gap=13.437%
+Budget=  3042 | Moves=  3042 | CPU std=23.030 | Pressure reduction=53.561% | Joint gap=9.077%
+Budget=  4564 | Moves=  4564 | CPU std=19.793 | Pressure reduction=55.984% | Joint gap=6.197%
+Budget=  6085 | Moves=  6085 | CPU std=16.951 | Pressure reduction=57.133% | Joint gap=4.519%
+Budget=  9128 | Moves=  9128 | CPU std=12.901 | Pressure reduction=58.309% | Joint gap=2.681%
+Budget= 12171 | Moves= 12171 | CPU std=11.310 | Pressure reduction=58.941% | Joint gap=1.902%
+Budget= 18257 | Moves= 18257 | CPU std=8.462 | Pressure reduction=59.205% | Joint gap=1.240%
+Budget= 30428 | Moves= 30428 | CPU std=4.519 | Pressure reduction=59.390% | Joint gap=0.679%
+Budget= 60857 | Moves= 34250 | CPU std=4.144 | Pressure reduction=59.419% | Joint gap=0.631%
+Sweep runtime: 18.707s
+
+===== CPU WEIGHT 0.05 =====
+
+                      migration_pct  cpu_std_pct  cache_std  bw_std  pressure_reduction_pct  retained_joint_benefit_pct  joint_gap_pct
+requested_budget_pct                                                                                                                  
+0.0                          0.0000      32.8735     4.1698  6.2320                  0.0000                      0.0000       148.2620
+0.1                          0.0991      32.6495     4.1419  4.9866                 15.6153                     26.0232       106.7912
+0.5                          0.4996      32.7294     4.0190  3.3052                 32.1471                     53.7481        64.0081
+1.0                          0.9991      32.3616     3.6776  2.6544                 39.4716                     66.1709        46.2859
+2.0                          1.9994      31.7141     3.0812  2.1972                 46.5300                     78.2791        29.7736
+3.0                          2.9990      31.1383     2.6076  2.0165                 50.4216                     84.9025        20.8193
+5.0                          4.9992      30.1289     1.9318  1.8357                 54.6609                     92.0929        11.1646
+7.5                          7.4994      29.1013     1.3702  1.7476                 57.0877                     96.1710         5.6467
+10.0                         9.9993      28.3113     1.0171  1.7066                 58.1864                     98.0057         3.1461
+15.0                        14.9993      26.7647     0.7454  1.6612                 58.8768                     99.1807         1.5221
+20.0                        19.9998      24.9162     0.7031  1.6387                 59.0187                     99.4625         1.1226
+30.0                        29.9994      21.4916     0.6948  1.6210                 59.0924                     99.6599         0.8372
+50.0                        49.9996      14.9567     0.6959  1.6123                 59.1216                     99.8136         0.6184
+100.0                       76.8946       7.1180     0.6974  1.6098                 59.1294                     99.9000         0.4965
+
+===== CPU WEIGHT 0.20 =====
+
+                      migration_pct  cpu_std_pct  cache_std  bw_std  pressure_reduction_pct  retained_joint_benefit_pct  joint_gap_pct
+requested_budget_pct                                                                                                                  
+0.0                          0.0000      32.8735     4.1698  6.2320                  0.0000                      0.0000       126.8673
+0.1                          0.0991      32.6443     4.1419  4.9866                 15.6151                     25.7082        91.9169
+0.5                          0.4996      32.6637     4.0181  3.3051                 32.1602                     53.0812        55.8717
+1.0                          0.9991      32.2154     3.6768  2.6530                 39.4878                     65.3803        40.8754
+2.0                          1.9994      31.4987     3.0786  2.1983                 46.5404                     77.3581        26.8935
+3.0                          2.9990      30.6791     2.6055  2.0192                 50.4201                     83.9539        19.2735
+5.0                          4.9992      29.3792     1.9342  1.8377                 54.6426                     91.1305        11.0290
+7.5                          7.4994      27.8189     1.3834  1.7523                 57.0274                     95.2258         6.2782
+10.0                         9.9993      26.4125     1.0385  1.7163                 58.1006                     97.1200         4.0686
+15.0                        14.9993      23.2386     0.7665  1.6787                 58.7793                     98.5397         2.3989
+20.0                        19.9998      20.0391     0.7243  1.6623                 58.9039                     99.0270         1.8240
+30.0                        29.9994      15.5358     0.7237  1.6488                 58.9518                     99.4370         1.3364
+50.0                        49.9996      10.3154     0.7222  1.6366                 58.9985                     99.7974         0.9173
+100.0                       77.6378       5.2081     0.7176  1.6286                 59.0340                    100.0200         0.6555
+
+===== CPU WEIGHT 0.70 =====
+
+                      migration_pct  cpu_std_pct  cache_std  bw_std  pressure_reduction_pct  retained_joint_benefit_pct  joint_gap_pct
+requested_budget_pct                                                                                                                  
+0.0                          0.0000      32.8735     4.1698  6.2320                  0.0000                      0.0000        55.5519
+0.1                          0.0991      32.6379     4.1419  4.9865                 15.6174                     22.6661        42.3299
+0.5                          0.4996      32.3696     4.0227  3.3025                 32.1275                     46.6906        28.6825
+1.0                          0.9991      31.6400     3.6946  2.6506                 39.3196                     57.8188        22.7725
+2.0                          1.9994      28.8918     3.2027  2.2610                 45.3046                     69.1439        16.9692
+3.0                          2.9990      26.4782     2.8408  2.1104                 48.5252                     75.9062        13.5374
+5.0                          4.9992      22.8503     2.2768  1.9743                 52.4239                     84.2760         9.2872
+7.5                          7.4994      19.6660     1.7969  1.9046                 54.9329                     89.9312         6.3929
+10.0                         9.9993      16.7238     1.4983  1.8790                 56.1584                     93.3479         4.6460
+15.0                        14.9993      12.9813     1.1370  1.8280                 57.4431                     96.9250         2.8142
+20.0                        19.9998      11.3973     0.9016  1.7837                 58.1533                     98.5602         1.9817
+30.0                        29.9994       8.4055     0.8155  1.7464                 58.4452                     99.9537         1.2663
+50.0                        49.9996       4.4150     0.7683  1.7109                 58.6570                    101.0984         0.6831
+100.0                       58.9536       4.0401     0.7559  1.7034                 58.7033                    101.2154         0.6202

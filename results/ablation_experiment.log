@@ -1,0 +1,220 @@
+Compiling kernels...
+
+===== HOUR 162 | CPU WEIGHT 0.00 =====
+random_placement       | seed=42 | CPU std=29.119 | Pressure reduction=52.652% | Joint gap=33.174% | Time=0.267s
+random_placement       | seed=43 | CPU std=29.128 | Pressure reduction=52.777% | Joint gap=32.823% | Time=0.265s
+random_placement       | seed=44 | CPU std=28.838 | Pressure reduction=52.070% | Joint gap=34.718% | Time=0.254s
+random_placement       | seed=45 | CPU std=29.549 | Pressure reduction=52.543% | Joint gap=33.399% | Time=0.264s
+random_placement       | seed=46 | CPU std=29.434 | Pressure reduction=52.295% | Joint gap=34.149% | Time=0.267s
+random_order_joint     | seed=42 | CPU std=31.330 | Pressure reduction=62.470% | Joint gap=5.815% | Time=0.594s
+random_order_joint     | seed=43 | CPU std=31.659 | Pressure reduction=62.393% | Joint gap=6.030% | Time=0.611s
+random_order_joint     | seed=44 | CPU std=31.089 | Pressure reduction=62.410% | Joint gap=5.993% | Time=0.582s
+random_order_joint     | seed=45 | CPU std=31.227 | Pressure reduction=62.402% | Joint gap=5.997% | Time=0.568s
+random_order_joint     | seed=46 | CPU std=31.352 | Pressure reduction=62.462% | Joint gap=5.849% | Time=0.574s
+cpu_order_joint        | seed=42 | CPU std=28.061 | Pressure reduction=62.714% | Joint gap=5.195% | Time=0.562s
+joint_greedy           | seed=42 | CPU std=27.742 | Pressure reduction=64.495% | Joint gap=0.268% | Time=0.568s
+
+===== HOUR 162 | CPU WEIGHT 0.20 =====
+random_placement       | seed=42 | CPU std=29.119 | Pressure reduction=52.652% | Joint gap=28.571% | Time=0.250s
+random_placement       | seed=43 | CPU std=29.128 | Pressure reduction=52.777% | Joint gap=28.292% | Time=0.254s
+random_placement       | seed=44 | CPU std=28.838 | Pressure reduction=52.070% | Joint gap=29.767% | Time=0.256s
+random_placement       | seed=45 | CPU std=29.549 | Pressure reduction=52.543% | Joint gap=28.811% | Time=0.257s
+random_placement       | seed=46 | CPU std=29.434 | Pressure reduction=52.295% | Joint gap=29.395% | Time=0.257s
+random_order_joint     | seed=42 | CPU std=5.317 | Pressure reduction=62.553% | Joint gap=4.531% | Time=0.538s
+random_order_joint     | seed=43 | CPU std=5.496 | Pressure reduction=62.479% | Joint gap=4.702% | Time=0.541s
+random_order_joint     | seed=44 | CPU std=5.308 | Pressure reduction=62.491% | Joint gap=4.677% | Time=0.525s
+random_order_joint     | seed=45 | CPU std=5.500 | Pressure reduction=62.485% | Joint gap=4.683% | Time=0.528s
+random_order_joint     | seed=46 | CPU std=5.453 | Pressure reduction=62.543% | Joint gap=4.569% | Time=0.526s
+cpu_order_joint        | seed=42 | CPU std=4.739 | Pressure reduction=62.784% | Joint gap=4.050% | Time=0.525s
+joint_greedy           | seed=42 | CPU std=5.191 | Pressure reduction=64.323% | Joint gap=0.668% | Time=0.530s
+
+===== HOUR 162 | CPU WEIGHT 0.70 =====
+random_placement       | seed=42 | CPU std=29.119 | Pressure reduction=52.652% | Joint gap=17.062% | Time=0.251s
+random_placement       | seed=43 | CPU std=29.128 | Pressure reduction=52.777% | Joint gap=16.962% | Time=0.254s
+random_placement       | seed=44 | CPU std=28.838 | Pressure reduction=52.070% | Joint gap=17.389% | Time=0.281s
+random_placement       | seed=45 | CPU std=29.549 | Pressure reduction=52.543% | Joint gap=17.341% | Time=0.262s
+random_placement       | seed=46 | CPU std=29.434 | Pressure reduction=52.295% | Joint gap=17.510% | Time=0.269s
+random_order_joint     | seed=42 | CPU std=4.697 | Pressure reduction=62.875% | Joint gap=1.593% | Time=0.575s
+random_order_joint     | seed=43 | CPU std=4.910 | Pressure reduction=62.758% | Joint gap=1.707% | Time=0.574s
+random_order_joint     | seed=44 | CPU std=4.697 | Pressure reduction=62.791% | Joint gap=1.665% | Time=0.564s
+random_order_joint     | seed=45 | CPU std=4.987 | Pressure reduction=62.763% | Joint gap=1.708% | Time=0.573s
+random_order_joint     | seed=46 | CPU std=4.893 | Pressure reduction=62.867% | Joint gap=1.620% | Time=0.573s
+cpu_order_joint        | seed=42 | CPU std=3.679 | Pressure reduction=62.964% | Joint gap=1.462% | Time=0.571s
+joint_greedy           | seed=42 | CPU std=2.659 | Pressure reduction=63.369% | Joint gap=1.099% | Time=0.582s
+
+===== HOUR 168 | CPU WEIGHT 0.00 =====
+random_placement       | seed=42 | CPU std=30.009 | Pressure reduction=32.371% | Joint gap=27.273% | Time=0.263s
+random_placement       | seed=43 | CPU std=29.822 | Pressure reduction=31.934% | Joint gap=27.892% | Time=0.261s
+random_placement       | seed=44 | CPU std=30.015 | Pressure reduction=31.994% | Joint gap=27.739% | Time=0.262s
+random_placement       | seed=45 | CPU std=30.058 | Pressure reduction=32.067% | Joint gap=27.599% | Time=0.262s
+random_placement       | seed=46 | CPU std=30.357 | Pressure reduction=31.761% | Joint gap=28.353% | Time=0.259s
+random_order_joint     | seed=42 | CPU std=29.043 | Pressure reduction=44.445% | Joint gap=3.844% | Time=0.600s
+random_order_joint     | seed=43 | CPU std=29.112 | Pressure reduction=44.246% | Joint gap=4.226% | Time=0.575s
+random_order_joint     | seed=44 | CPU std=29.041 | Pressure reduction=44.315% | Joint gap=4.038% | Time=0.587s
+random_order_joint     | seed=45 | CPU std=29.375 | Pressure reduction=44.451% | Joint gap=3.790% | Time=0.578s
+random_order_joint     | seed=46 | CPU std=29.136 | Pressure reduction=44.545% | Joint gap=3.647% | Time=0.579s
+cpu_order_joint        | seed=42 | CPU std=26.740 | Pressure reduction=44.546% | Joint gap=3.419% | Time=0.571s
+joint_greedy           | seed=42 | CPU std=26.995 | Pressure reduction=46.379% | Joint gap=0.045% | Time=0.586s
+
+===== HOUR 168 | CPU WEIGHT 0.20 =====
+random_placement       | seed=42 | CPU std=30.009 | Pressure reduction=32.371% | Joint gap=23.944% | Time=0.261s
+random_placement       | seed=43 | CPU std=29.822 | Pressure reduction=31.934% | Joint gap=24.413% | Time=0.262s
+random_placement       | seed=44 | CPU std=30.015 | Pressure reduction=31.994% | Joint gap=24.318% | Time=0.260s
+random_placement       | seed=45 | CPU std=30.058 | Pressure reduction=32.067% | Joint gap=24.212% | Time=0.262s
+random_placement       | seed=46 | CPU std=30.357 | Pressure reduction=31.761% | Joint gap=24.858% | Time=0.268s
+random_order_joint     | seed=42 | CPU std=6.331 | Pressure reduction=44.573% | Joint gap=2.982% | Time=0.551s
+random_order_joint     | seed=43 | CPU std=6.451 | Pressure reduction=44.369% | Joint gap=3.295% | Time=0.546s
+random_order_joint     | seed=44 | CPU std=6.524 | Pressure reduction=44.468% | Joint gap=3.103% | Time=0.546s
+random_order_joint     | seed=45 | CPU std=6.508 | Pressure reduction=44.569% | Joint gap=2.955% | Time=0.536s
+random_order_joint     | seed=46 | CPU std=6.522 | Pressure reduction=44.666% | Joint gap=2.836% | Time=0.545s
+cpu_order_joint        | seed=42 | CPU std=5.927 | Pressure reduction=44.620% | Joint gap=2.712% | Time=0.534s
+joint_greedy           | seed=42 | CPU std=7.061 | Pressure reduction=46.135% | Joint gap=0.493% | Time=0.547s
+
+===== HOUR 168 | CPU WEIGHT 0.70 =====
+random_placement       | seed=42 | CPU std=30.009 | Pressure reduction=32.371% | Joint gap=15.623% | Time=0.258s
+random_placement       | seed=43 | CPU std=29.822 | Pressure reduction=31.934% | Joint gap=15.716% | Time=0.263s
+random_placement       | seed=44 | CPU std=30.015 | Pressure reduction=31.994% | Joint gap=15.766% | Time=0.249s
+random_placement       | seed=45 | CPU std=30.058 | Pressure reduction=32.067% | Joint gap=15.745% | Time=0.253s
+random_placement       | seed=46 | CPU std=30.357 | Pressure reduction=31.761% | Joint gap=16.120% | Time=0.262s
+random_order_joint     | seed=42 | CPU std=5.733 | Pressure reduction=45.011% | Joint gap=1.106% | Time=0.526s
+random_order_joint     | seed=43 | CPU std=5.764 | Pressure reduction=44.815% | Joint gap=1.228% | Time=0.522s
+random_order_joint     | seed=44 | CPU std=5.722 | Pressure reduction=44.848% | Joint gap=1.188% | Time=0.528s
+random_order_joint     | seed=45 | CPU std=5.661 | Pressure reduction=44.957% | Joint gap=1.121% | Time=0.520s
+random_order_joint     | seed=46 | CPU std=5.711 | Pressure reduction=45.095% | Joint gap=1.056% | Time=0.526s
+cpu_order_joint        | seed=42 | CPU std=4.546 | Pressure reduction=44.887% | Joint gap=1.013% | Time=0.524s
+joint_greedy           | seed=42 | CPU std=3.162 | Pressure reduction=44.470% | Joint gap=1.144% | Time=0.533s
+
+===== HOUR 180 | CPU WEIGHT 0.00 =====
+random_placement       | seed=42 | CPU std=30.243 | Pressure reduction=55.419% | Joint gap=32.887% | Time=0.257s
+random_placement       | seed=43 | CPU std=29.940 | Pressure reduction=55.830% | Joint gap=31.577% | Time=0.256s
+random_placement       | seed=44 | CPU std=29.869 | Pressure reduction=55.939% | Joint gap=31.287% | Time=0.253s
+random_placement       | seed=45 | CPU std=29.673 | Pressure reduction=55.631% | Joint gap=32.213% | Time=0.260s
+random_placement       | seed=46 | CPU std=29.806 | Pressure reduction=56.073% | Joint gap=30.840% | Time=0.260s
+random_order_joint     | seed=42 | CPU std=30.206 | Pressure reduction=64.369% | Joint gap=5.667% | Time=0.567s
+random_order_joint     | seed=43 | CPU std=30.178 | Pressure reduction=64.387% | Joint gap=5.611% | Time=0.578s
+random_order_joint     | seed=44 | CPU std=30.578 | Pressure reduction=64.467% | Joint gap=5.347% | Time=0.565s
+random_order_joint     | seed=45 | CPU std=30.471 | Pressure reduction=64.272% | Joint gap=5.983% | Time=0.571s
+random_order_joint     | seed=46 | CPU std=30.310 | Pressure reduction=64.398% | Joint gap=5.571% | Time=0.567s
+cpu_order_joint        | seed=42 | CPU std=27.541 | Pressure reduction=64.633% | Joint gap=4.812% | Time=0.569s
+joint_greedy           | seed=42 | CPU std=28.894 | Pressure reduction=66.090% | Joint gap=0.340% | Time=0.583s
+
+===== HOUR 180 | CPU WEIGHT 0.20 =====
+random_placement       | seed=42 | CPU std=30.243 | Pressure reduction=55.419% | Joint gap=28.464% | Time=0.273s
+random_placement       | seed=43 | CPU std=29.940 | Pressure reduction=55.830% | Joint gap=27.373% | Time=0.276s
+random_placement       | seed=44 | CPU std=29.869 | Pressure reduction=55.939% | Joint gap=27.131% | Time=0.287s
+random_placement       | seed=45 | CPU std=29.673 | Pressure reduction=55.631% | Joint gap=27.844% | Time=0.270s
+random_placement       | seed=46 | CPU std=29.806 | Pressure reduction=56.073% | Joint gap=26.764% | Time=0.270s
+random_order_joint     | seed=42 | CPU std=6.472 | Pressure reduction=64.452% | Joint gap=4.436% | Time=0.579s
+random_order_joint     | seed=43 | CPU std=6.505 | Pressure reduction=64.488% | Joint gap=4.351% | Time=0.545s
+random_order_joint     | seed=44 | CPU std=6.584 | Pressure reduction=64.562% | Joint gap=4.157% | Time=0.545s
+random_order_joint     | seed=45 | CPU std=6.672 | Pressure reduction=64.354% | Joint gap=4.697% | Time=0.547s
+random_order_joint     | seed=46 | CPU std=6.417 | Pressure reduction=64.481% | Joint gap=4.359% | Time=0.552s
+cpu_order_joint        | seed=42 | CPU std=6.296 | Pressure reduction=64.697% | Joint gap=3.794% | Time=0.542s
+joint_greedy           | seed=42 | CPU std=7.218 | Pressure reduction=65.907% | Joint gap=0.823% | Time=0.562s
+
+===== HOUR 180 | CPU WEIGHT 0.70 =====
+random_placement       | seed=42 | CPU std=30.243 | Pressure reduction=55.419% | Joint gap=17.406% | Time=0.262s
+random_placement       | seed=43 | CPU std=29.940 | Pressure reduction=55.830% | Joint gap=16.862% | Time=0.270s
+random_placement       | seed=44 | CPU std=29.869 | Pressure reduction=55.939% | Joint gap=16.740% | Time=0.269s
+random_placement       | seed=45 | CPU std=29.673 | Pressure reduction=55.631% | Joint gap=16.922% | Time=0.262s
+random_placement       | seed=46 | CPU std=29.806 | Pressure reduction=56.073% | Joint gap=16.575% | Time=0.262s
+random_order_joint     | seed=42 | CPU std=5.867 | Pressure reduction=64.719% | Joint gap=1.665% | Time=0.546s
+random_order_joint     | seed=43 | CPU std=5.757 | Pressure reduction=64.728% | Joint gap=1.646% | Time=0.543s
+random_order_joint     | seed=44 | CPU std=5.773 | Pressure reduction=64.814% | Joint gap=1.564% | Time=0.546s
+random_order_joint     | seed=45 | CPU std=5.806 | Pressure reduction=64.619% | Joint gap=1.757% | Time=0.544s
+random_order_joint     | seed=46 | CPU std=5.782 | Pressure reduction=64.731% | Joint gap=1.645% | Time=0.547s
+cpu_order_joint        | seed=42 | CPU std=4.788 | Pressure reduction=64.866% | Joint gap=1.423% | Time=0.540s
+joint_greedy           | seed=42 | CPU std=3.006 | Pressure reduction=64.722% | Joint gap=1.378% | Time=0.553s
+
+===== HOUR 186 | CPU WEIGHT 0.00 =====
+random_placement       | seed=42 | CPU std=30.113 | Pressure reduction=47.658% | Joint gap=31.587% | Time=0.277s
+random_placement       | seed=43 | CPU std=30.030 | Pressure reduction=47.921% | Joint gap=30.907% | Time=0.298s
+random_placement       | seed=44 | CPU std=30.213 | Pressure reduction=47.849% | Joint gap=31.061% | Time=0.266s
+random_placement       | seed=45 | CPU std=30.101 | Pressure reduction=47.951% | Joint gap=30.839% | Time=0.266s
+random_placement       | seed=46 | CPU std=29.904 | Pressure reduction=48.076% | Joint gap=30.534% | Time=0.274s
+random_order_joint     | seed=42 | CPU std=30.771 | Pressure reduction=58.075% | Joint gap=5.100% | Time=0.622s
+random_order_joint     | seed=43 | CPU std=31.060 | Pressure reduction=58.137% | Joint gap=4.938% | Time=0.622s
+random_order_joint     | seed=44 | CPU std=31.039 | Pressure reduction=58.106% | Joint gap=5.022% | Time=0.621s
+random_order_joint     | seed=45 | CPU std=30.519 | Pressure reduction=58.061% | Joint gap=5.141% | Time=0.621s
+random_order_joint     | seed=46 | CPU std=30.855 | Pressure reduction=58.101% | Joint gap=5.030% | Time=0.600s
+cpu_order_joint        | seed=42 | CPU std=28.100 | Pressure reduction=58.309% | Joint gap=4.451% | Time=0.595s
+joint_greedy           | seed=42 | CPU std=28.145 | Pressure reduction=59.980% | Joint gap=0.182% | Time=0.606s
+
+===== HOUR 186 | CPU WEIGHT 0.20 =====
+random_placement       | seed=42 | CPU std=30.113 | Pressure reduction=47.658% | Joint gap=27.387% | Time=0.256s
+random_placement       | seed=43 | CPU std=30.030 | Pressure reduction=47.921% | Joint gap=26.831% | Time=0.272s
+random_placement       | seed=44 | CPU std=30.213 | Pressure reduction=47.849% | Joint gap=26.980% | Time=0.271s
+random_placement       | seed=45 | CPU std=30.101 | Pressure reduction=47.951% | Joint gap=26.787% | Time=0.268s
+random_placement       | seed=46 | CPU std=29.904 | Pressure reduction=48.076% | Joint gap=26.515% | Time=0.279s
+random_order_joint     | seed=42 | CPU std=6.509 | Pressure reduction=58.183% | Joint gap=3.962% | Time=0.585s
+random_order_joint     | seed=43 | CPU std=6.466 | Pressure reduction=58.238% | Joint gap=3.844% | Time=0.584s
+random_order_joint     | seed=44 | CPU std=6.408 | Pressure reduction=58.204% | Joint gap=3.918% | Time=0.584s
+random_order_joint     | seed=45 | CPU std=6.497 | Pressure reduction=58.158% | Joint gap=4.018% | Time=0.585s
+random_order_joint     | seed=46 | CPU std=6.599 | Pressure reduction=58.209% | Joint gap=3.910% | Time=0.587s
+cpu_order_joint        | seed=42 | CPU std=6.207 | Pressure reduction=58.391% | Joint gap=3.489% | Time=0.585s
+joint_greedy           | seed=42 | CPU std=7.013 | Pressure reduction=59.786% | Joint gap=0.648% | Time=0.595s
+
+===== HOUR 186 | CPU WEIGHT 0.70 =====
+random_placement       | seed=42 | CPU std=30.113 | Pressure reduction=47.658% | Joint gap=16.887% | Time=0.280s
+random_placement       | seed=43 | CPU std=30.030 | Pressure reduction=47.921% | Joint gap=16.642% | Time=0.278s
+random_placement       | seed=44 | CPU std=30.213 | Pressure reduction=47.849% | Joint gap=16.779% | Time=0.277s
+random_placement       | seed=45 | CPU std=30.101 | Pressure reduction=47.951% | Joint gap=16.657% | Time=0.277s
+random_placement       | seed=46 | CPU std=29.904 | Pressure reduction=48.076% | Joint gap=16.468% | Time=0.277s
+random_order_joint     | seed=42 | CPU std=5.852 | Pressure reduction=58.497% | Joint gap=1.488% | Time=0.578s
+random_order_joint     | seed=43 | CPU std=5.792 | Pressure reduction=58.552% | Joint gap=1.439% | Time=0.583s
+random_order_joint     | seed=44 | CPU std=5.683 | Pressure reduction=58.544% | Joint gap=1.437% | Time=0.582s
+random_order_joint     | seed=45 | CPU std=5.790 | Pressure reduction=58.501% | Joint gap=1.481% | Time=0.583s
+random_order_joint     | seed=46 | CPU std=5.797 | Pressure reduction=58.533% | Joint gap=1.454% | Time=0.587s
+cpu_order_joint        | seed=42 | CPU std=4.724 | Pressure reduction=58.620% | Joint gap=1.283% | Time=0.580s
+joint_greedy           | seed=42 | CPU std=3.475 | Pressure reduction=58.513% | Joint gap=1.251% | Time=0.590s
+
+===== CPU WEIGHT 0.00 =====
+                    cpu_std_pct  cache_std  bw_std  pressure_reduction_pct  joint_reduction_pct  joint_gap_pct  runtime_sec
+method                                                                                                                     
+cpu_order_joint         27.6108     0.9951  1.8650                 57.5506              57.7291         4.4693       0.5742
+joint_greedy            27.9442     0.6765  1.5873                 59.2359              59.4143         0.2086       0.5858
+random_order_joint      30.4175     0.9502  1.9464                 57.3257              57.4702         5.1320       0.5890
+random_placement        29.8110     2.1015  3.0691                 47.0406              47.0660        31.0426       0.2646
+
+===== CPU WEIGHT 0.20 =====
+                    cpu_std_pct  cache_std  bw_std  pressure_reduction_pct  joint_reduction_pct  joint_gap_pct  runtime_sec
+method                                                                                                                     
+cpu_order_joint          5.7922     0.9738  1.8581                 57.6227              53.1587         3.5114       0.5464
+joint_greedy             6.6208     0.7551  1.6094                 59.0377              54.4222         0.6580       0.5585
+random_order_joint       6.2269     0.9227  1.9358                 57.4262              52.9464         3.9992       0.5538
+random_placement        29.8110     2.1015  3.0691                 47.0406              42.6320        26.9329       0.2654
+
+===== CPU WEIGHT 0.70 =====
+                    cpu_std_pct  cache_std  bw_std  pressure_reduction_pct  joint_reduction_pct  joint_gap_pct  runtime_sec
+method                                                                                                                     
+cpu_order_joint          4.4342     0.9324  1.8296                 57.8341              34.3932         1.2953       0.5537
+joint_greedy             3.0753     1.1153  1.7547                 57.7683              34.4365         1.2182       0.5646
+random_order_joint       5.5337     0.8652  1.8885                 57.7509              34.2768         1.4784       0.5560
+random_placement        29.8110     2.1015  3.0691                 47.0406              24.4600        16.6587       0.2658
+
+===== FEASIBILITY =====
+
+                               sum  count  mean
+cpu_weight method                              
+0.0        cpu_order_joint       4      4   1.0
+           joint_greedy          4      4   1.0
+           random_order_joint   20     20   1.0
+           random_placement     20     20   1.0
+0.2        cpu_order_joint       4      4   1.0
+           joint_greedy          4      4   1.0
+           random_order_joint   20     20   1.0
+           random_placement     20     20   1.0
+0.7        cpu_order_joint       4      4   1.0
+           joint_greedy          4      4   1.0
+           random_order_joint   20     20   1.0
+           random_placement     20     20   1.0
+
+===== RANDOM SEED VARIABILITY =====
+
+cpu_weight  method            
+0.0         random_order_joint    0.1576
+            random_placement      0.5890
+0.2         random_order_joint    0.1278
+            random_placement      0.4794
+0.7         random_order_joint    0.0531
+            random_placement      0.2226

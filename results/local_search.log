@@ -1,0 +1,63 @@
+Compiling local search kernel...
+
+===== HOUR 162 | RHO 1.50 =====
+Pass  1 | moves=    20 | J=  71733.7969 | gap= 14.2754% | improvement=0.000000%
+
+Initial gap: 14.2754%
+Final gap: 14.2754%
+Runtime: 0.6020s
+
+===== HOUR 162 | RHO 1.85 =====
+Pass  1 | moves=    77 | J=  71702.7892 | gap= 14.2260% | improvement=0.000001%
+
+Initial gap: 14.2260%
+Final gap: 14.2260%
+Runtime: 0.5676s
+
+===== HOUR 168 | RHO 1.50 =====
+Pass  1 | moves=     6 | J=  65187.0621 | gap=  5.6022% | improvement=0.000000%
+
+Initial gap: 5.6022%
+Final gap: 5.6022%
+Runtime: 0.5987s
+
+===== HOUR 168 | RHO 1.85 =====
+Pass  1 | moves=     2 | J=  65138.9982 | gap=  5.5244% | improvement=0.000000%
+
+Initial gap: 5.5244%
+Final gap: 5.5244%
+Runtime: 0.5699s
+
+===== HOUR 180 | RHO 1.50 =====
+Pass  1 | moves=    90 | J=  86359.3516 | gap= 12.0202% | improvement=0.000000%
+
+Initial gap: 12.0202%
+Final gap: 12.0202%
+Runtime: 0.5993s
+
+===== HOUR 180 | RHO 1.85 =====
+Pass  1 | moves=    56 | J=  86280.4866 | gap= 11.9179% | improvement=0.000000%
+
+Initial gap: 11.9179%
+Final gap: 11.9179%
+Runtime: 0.5919s
+
+===== HOUR 186 | RHO 1.50 =====
+Pass  1 | moves=   119 | J=  66882.2469 | gap=  7.2444% | improvement=0.000001%
+
+Initial gap: 7.2444%
+Final gap: 7.2444%
+Runtime: 0.6210s
+
+===== HOUR 186 | RHO 1.85 =====
+Pass  1 | moves=    51 | J=  66832.1693 | gap=  7.1641% | improvement=0.000000%
+
+Initial gap: 7.1641%
+Final gap: 7.1641%
+Runtime: 0.5798s
+
+===== MEAN RESULTS =====
+      initial_gap_pct  bound_gap_pct  local_improvement_pct  historical_improvement_pct  passes  total_moves  runtime_sec
+rho                                                                                                                      
+1.50           9.7855         9.7855                    0.0                     59.2066     1.0        58.75       0.6053
+1.85           9.7081         9.7081                    0.0                     59.2356     1.0        46.50       0.5773

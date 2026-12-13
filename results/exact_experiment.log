@@ -1,0 +1,122 @@
+
+n=12 | m=3 | seed=42 | budget=1
+Status=optimal | Heuristic=1.208325 | Solver=1.208325 | LB=1.175436 | True gap=0.0000% | Certified gap=2.7980% | Runtime=0.017s
+
+n=12 | m=3 | seed=42 | budget=3
+Status=optimal | Heuristic=1.048084 | Solver=1.048084 | LB=1.000000 | True gap=0.0000% | Certified gap=4.8084% | Runtime=0.189s
+
+n=12 | m=3 | seed=42 | budget=None
+Status=optimal | Heuristic=1.022529 | Solver=1.004419 | LB=1.000000 | True gap=1.8030% | Certified gap=2.2529% | Runtime=0.073s
+
+n=12 | m=3 | seed=43 | budget=1
+Status=optimal | Heuristic=1.157421 | Solver=1.157421 | LB=1.087424 | True gap=0.0000% | Certified gap=6.4370% | Runtime=0.002s
+
+n=12 | m=3 | seed=43 | budget=3
+Status=optimal | Heuristic=1.138598 | Solver=1.113931 | LB=1.000000 | True gap=2.2144% | Certified gap=13.8598% | Runtime=0.120s
+
+n=12 | m=3 | seed=43 | budget=None
+Status=optimal | Heuristic=1.143002 | Solver=1.086849 | LB=1.000000 | True gap=5.1666% | Certified gap=14.3002% | Runtime=0.123s
+
+n=12 | m=3 | seed=44 | budget=1
+Status=optimal | Heuristic=1.151327 | Solver=1.108105 | LB=1.035917 | True gap=3.9005% | Certified gap=11.1409% | Runtime=0.008s
+
+n=12 | m=3 | seed=44 | budget=3
+Status=optimal | Heuristic=1.145594 | Solver=1.067027 | LB=1.000000 | True gap=7.3632% | Certified gap=14.5594% | Runtime=0.147s
+
+n=12 | m=3 | seed=44 | budget=None
+Status=optimal | Heuristic=1.069382 | Solver=1.031447 | LB=1.000000 | True gap=3.6778% | Certified gap=6.9382% | Runtime=0.165s
+
+n=18 | m=3 | seed=42 | budget=1
+Status=optimal | Heuristic=1.034775 | Solver=1.034775 | LB=1.000000 | True gap=0.0000% | Certified gap=3.4775% | Runtime=0.003s
+
+n=18 | m=3 | seed=42 | budget=4
+Status=optimal | Heuristic=1.024211 | Solver=1.011590 | LB=1.000000 | True gap=1.2477% | Certified gap=2.4211% | Runtime=0.084s
+
+n=18 | m=3 | seed=42 | budget=None
+Status=optimal | Heuristic=1.014985 | Solver=1.002671 | LB=1.000000 | True gap=1.2282% | Certified gap=1.4985% | Runtime=0.375s
+
+n=18 | m=3 | seed=43 | budget=1
+Status=optimal | Heuristic=1.247159 | Solver=1.210784 | LB=1.176991 | True gap=3.0043% | Certified gap=5.9616% | Runtime=0.007s
+
+n=18 | m=3 | seed=43 | budget=4
+Status=optimal | Heuristic=1.060087 | Solver=1.022789 | LB=1.000000 | True gap=3.6467% | Certified gap=6.0087% | Runtime=0.148s
+
+n=18 | m=3 | seed=43 | budget=None
+Status=optimal | Heuristic=1.019449 | Solver=1.000162 | LB=1.000000 | True gap=1.9284% | Certified gap=1.9449% | Runtime=0.233s
+
+n=18 | m=3 | seed=44 | budget=1
+Status=optimal | Heuristic=1.109440 | Solver=1.105354 | LB=1.043706 | True gap=0.3696% | Certified gap=6.2981% | Runtime=0.004s
+
+n=18 | m=3 | seed=44 | budget=4
+Status=optimal | Heuristic=1.079879 | Solver=1.028413 | LB=1.000000 | True gap=5.0044% | Certified gap=7.9879% | Runtime=0.066s
+
+n=18 | m=3 | seed=44 | budget=None
+Status=optimal | Heuristic=1.065959 | Solver=1.014288 | LB=1.000000 | True gap=5.0943% | Certified gap=6.5959% | Runtime=0.160s
+
+n=24 | m=4 | seed=42 | budget=1
+Status=optimal | Heuristic=1.148621 | Solver=1.145633 | LB=1.105385 | True gap=0.2607% | Certified gap=3.9114% | Runtime=0.007s
+
+n=24 | m=4 | seed=42 | budget=6
+Status=optimal | Heuristic=1.119115 | Solver=1.071245 | LB=1.000000 | True gap=4.4686% | Certified gap=11.9115% | Runtime=0.561s
+
+n=24 | m=4 | seed=42 | budget=None
+Status=optimal | Heuristic=1.065340 | Solver=1.032612 | LB=1.000000 | True gap=3.1694% | Certified gap=6.5340% | Runtime=0.617s
+
+n=24 | m=4 | seed=43 | budget=1
+Status=optimal | Heuristic=1.107302 | Solver=1.107302 | LB=1.083760 | True gap=0.0000% | Certified gap=2.1723% | Runtime=0.005s
+
+n=24 | m=4 | seed=43 | budget=6
+Status=optimal | Heuristic=1.039147 | Solver=1.018522 | LB=1.000000 | True gap=2.0250% | Certified gap=3.9147% | Runtime=0.135s
+
+n=24 | m=4 | seed=43 | budget=None
+Status=optimal | Heuristic=1.053506 | Solver=1.000983 | LB=1.000000 | True gap=5.2471% | Certified gap=5.3506% | Runtime=0.574s
+
+n=24 | m=4 | seed=44 | budget=1
+Status=optimal | Heuristic=1.174804 | Solver=1.174804 | LB=1.123307 | True gap=0.0000% | Certified gap=4.5844% | Runtime=0.005s
+
+n=24 | m=4 | seed=44 | budget=6
+Status=optimal | Heuristic=1.060370 | Solver=1.056033 | LB=1.000000 | True gap=0.4107% | Certified gap=6.0370% | Runtime=0.301s
+
+n=24 | m=4 | seed=44 | budget=None
+Status=optimal | Heuristic=1.053442 | Solver=1.018950 | LB=1.000000 | True gap=3.3851% | Certified gap=5.3442% | Runtime=0.216s
+
+===== SOLVER STATUS =====
+
+n   m  budget        status 
+12  3  1             optimal    3
+       3             optimal    3
+       unrestricted  optimal    3
+18  3  1             optimal    3
+       4             optimal    3
+       unrestricted  optimal    3
+24  4  1             optimal    3
+       6             optimal    3
+       unrestricted  optimal    3
+
+===== EXACT COMPARISON =====
+
+                   true_gap_pct  certified_gap_pct  bound_gap_pct  combined_gap_pct  heuristic_runtime_sec  runtime_sec
+n  m budget                                                                                                            
+12 3 1                 1.300162           6.791968       5.401203          1.300162               0.183287     0.009149
+     3                 3.192543          11.075888       7.634737          3.192546               0.001108     0.151958
+     unrestricted      3.549152           7.830424       4.090492          3.549161               0.001533     0.120346
+18 3 1                 1.124622           5.245760       4.085108          1.124622               0.000930     0.004417
+     4                 3.299609           5.472574       2.093047          3.299609               0.000986     0.099111
+     unrestricted      2.750287           3.346431       0.570685          2.750297               0.000225     0.256053
+24 4 1                 0.086915           3.556034       3.465954          0.086915               0.000961     0.005672
+     6                 2.301405           7.287729       4.860029          2.301406               0.000996     0.332634
+     unrestricted      3.933882           5.742951       1.751514          3.933897               0.000190     0.468836
+
+===== OPTIMALITY COUNTS =====
+
+                   sum  count
+n  m budget                  
+12 3 1               3      3
+     3               3      3
+     unrestricted    3      3
+18 3 1               3      3
+     4               3      3
+     unrestricted    3      3
+24 4 1               3      3
+     6               3      3
+     unrestricted    3      3

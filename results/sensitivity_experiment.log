@@ -1,0 +1,268 @@
+
+===== HOUR 162 =====
+wc=0.00 | raw        -> raw        | reduction=55.050% | CPU std=26.486
+wc=0.00 | raw        -> weighted   | reduction=63.333% | CPU std=26.486
+wc=0.00 | raw        -> miss_rate  | reduction=62.668% | CPU std=26.486
+wc=0.00 | weighted   -> raw        | reduction=53.646% | CPU std=27.978
+wc=0.00 | weighted   -> weighted   | reduction=65.072% | CPU std=27.978
+wc=0.00 | weighted   -> miss_rate  | reduction=64.438% | CPU std=27.978
+wc=0.00 | miss_rate  -> raw        | reduction=53.828% | CPU std=27.742
+wc=0.00 | miss_rate  -> weighted   | reduction=65.008% | CPU std=27.742
+wc=0.00 | miss_rate  -> miss_rate  | reduction=64.495% | CPU std=27.742
+wc=0.05 | raw        -> raw        | reduction=55.009% | CPU std=10.982
+wc=0.05 | raw        -> weighted   | reduction=63.336% | CPU std=10.982
+wc=0.05 | raw        -> miss_rate  | reduction=62.656% | CPU std=10.982
+wc=0.05 | weighted   -> raw        | reduction=53.232% | CPU std=7.082
+wc=0.05 | weighted   -> weighted   | reduction=65.032% | CPU std=7.082
+wc=0.05 | weighted   -> miss_rate  | reduction=64.412% | CPU std=7.082
+wc=0.05 | miss_rate  -> raw        | reduction=53.383% | CPU std=7.301
+wc=0.05 | miss_rate  -> weighted   | reduction=64.964% | CPU std=7.301
+wc=0.05 | miss_rate  -> miss_rate  | reduction=64.457% | CPU std=7.301
+wc=0.20 | raw        -> raw        | reduction=54.848% | CPU std=6.879
+wc=0.20 | raw        -> weighted   | reduction=63.146% | CPU std=6.879
+wc=0.20 | raw        -> miss_rate  | reduction=62.456% | CPU std=6.879
+wc=0.20 | weighted   -> raw        | reduction=52.971% | CPU std=5.009
+wc=0.20 | weighted   -> weighted   | reduction=64.898% | CPU std=5.009
+wc=0.20 | weighted   -> miss_rate  | reduction=64.283% | CPU std=5.009
+wc=0.20 | miss_rate  -> raw        | reduction=53.141% | CPU std=5.191
+wc=0.20 | miss_rate  -> weighted   | reduction=64.828% | CPU std=5.191
+wc=0.20 | miss_rate  -> miss_rate  | reduction=64.323% | CPU std=5.191
+wc=0.70 | raw        -> raw        | reduction=53.426% | CPU std=2.818
+wc=0.70 | raw        -> weighted   | reduction=62.561% | CPU std=2.818
+wc=0.70 | raw        -> miss_rate  | reduction=61.937% | CPU std=2.818
+wc=0.70 | weighted   -> raw        | reduction=52.074% | CPU std=2.615
+wc=0.70 | weighted   -> weighted   | reduction=63.934% | CPU std=2.615
+wc=0.70 | weighted   -> miss_rate  | reduction=63.314% | CPU std=2.615
+wc=0.70 | miss_rate  -> raw        | reduction=52.224% | CPU std=2.659
+wc=0.70 | miss_rate  -> weighted   | reduction=63.882% | CPU std=2.659
+wc=0.70 | miss_rate  -> miss_rate  | reduction=63.369% | CPU std=2.659
+
+===== HOUR 168 =====
+wc=0.00 | raw        -> raw        | reduction=36.885% | CPU std=25.590
+wc=0.00 | raw        -> weighted   | reduction=44.371% | CPU std=25.590
+wc=0.00 | raw        -> miss_rate  | reduction=43.689% | CPU std=25.590
+wc=0.00 | weighted   -> raw        | reduction=35.364% | CPU std=27.127
+wc=0.00 | weighted   -> weighted   | reduction=46.985% | CPU std=27.127
+wc=0.00 | weighted   -> miss_rate  | reduction=46.305% | CPU std=27.127
+wc=0.00 | miss_rate  -> raw        | reduction=35.383% | CPU std=26.995
+wc=0.00 | miss_rate  -> weighted   | reduction=46.908% | CPU std=26.995
+wc=0.00 | miss_rate  -> miss_rate  | reduction=46.379% | CPU std=26.995
+wc=0.05 | raw        -> raw        | reduction=36.848% | CPU std=11.857
+wc=0.05 | raw        -> weighted   | reduction=44.380% | CPU std=11.857
+wc=0.05 | raw        -> miss_rate  | reduction=43.704% | CPU std=11.857
+wc=0.05 | weighted   -> raw        | reduction=35.401% | CPU std=9.271
+wc=0.05 | weighted   -> weighted   | reduction=46.938% | CPU std=9.271
+wc=0.05 | weighted   -> miss_rate  | reduction=46.269% | CPU std=9.271
+wc=0.05 | miss_rate  -> raw        | reduction=35.417% | CPU std=9.375
+wc=0.05 | miss_rate  -> weighted   | reduction=46.855% | CPU std=9.375
+wc=0.05 | miss_rate  -> miss_rate  | reduction=46.333% | CPU std=9.375
+wc=0.20 | raw        -> raw        | reduction=36.559% | CPU std=8.938
+wc=0.20 | raw        -> weighted   | reduction=44.272% | CPU std=8.938
+wc=0.20 | raw        -> miss_rate  | reduction=43.608% | CPU std=8.938
+wc=0.20 | weighted   -> raw        | reduction=35.067% | CPU std=7.051
+wc=0.20 | weighted   -> weighted   | reduction=46.745% | CPU std=7.051
+wc=0.20 | weighted   -> miss_rate  | reduction=46.084% | CPU std=7.051
+wc=0.20 | miss_rate  -> raw        | reduction=35.038% | CPU std=7.061
+wc=0.20 | miss_rate  -> weighted   | reduction=46.651% | CPU std=7.061
+wc=0.20 | miss_rate  -> miss_rate  | reduction=46.135% | CPU std=7.061
+wc=0.70 | raw        -> raw        | reduction=34.473% | CPU std=3.313
+wc=0.70 | raw        -> weighted   | reduction=42.675% | CPU std=3.313
+wc=0.70 | raw        -> miss_rate  | reduction=42.057% | CPU std=3.313
+wc=0.70 | weighted   -> raw        | reduction=33.700% | CPU std=3.166
+wc=0.70 | weighted   -> weighted   | reduction=45.105% | CPU std=3.166
+wc=0.70 | weighted   -> miss_rate  | reduction=44.457% | CPU std=3.166
+wc=0.70 | miss_rate  -> raw        | reduction=33.652% | CPU std=3.162
+wc=0.70 | miss_rate  -> weighted   | reduction=44.986% | CPU std=3.162
+wc=0.70 | miss_rate  -> miss_rate  | reduction=44.470% | CPU std=3.162
+
+===== HOUR 180 =====
+wc=0.00 | raw        -> raw        | reduction=51.192% | CPU std=27.980
+wc=0.00 | raw        -> weighted   | reduction=64.375% | CPU std=27.980
+wc=0.00 | raw        -> miss_rate  | reduction=63.698% | CPU std=27.980
+wc=0.00 | weighted   -> raw        | reduction=50.437% | CPU std=28.820
+wc=0.00 | weighted   -> weighted   | reduction=66.683% | CPU std=28.820
+wc=0.00 | weighted   -> miss_rate  | reduction=66.042% | CPU std=28.820
+wc=0.00 | miss_rate  -> raw        | reduction=50.440% | CPU std=28.894
+wc=0.00 | miss_rate  -> weighted   | reduction=66.625% | CPU std=28.894
+wc=0.00 | miss_rate  -> miss_rate  | reduction=66.090% | CPU std=28.894
+wc=0.05 | raw        -> raw        | reduction=51.178% | CPU std=15.307
+wc=0.05 | raw        -> weighted   | reduction=64.355% | CPU std=15.307
+wc=0.05 | raw        -> miss_rate  | reduction=63.672% | CPU std=15.307
+wc=0.05 | weighted   -> raw        | reduction=49.730% | CPU std=9.769
+wc=0.05 | weighted   -> weighted   | reduction=66.643% | CPU std=9.769
+wc=0.05 | weighted   -> miss_rate  | reduction=66.016% | CPU std=9.769
+wc=0.05 | miss_rate  -> raw        | reduction=49.785% | CPU std=9.898
+wc=0.05 | miss_rate  -> weighted   | reduction=66.581% | CPU std=9.898
+wc=0.05 | miss_rate  -> miss_rate  | reduction=66.050% | CPU std=9.898
+wc=0.20 | raw        -> raw        | reduction=50.959% | CPU std=10.878
+wc=0.20 | raw        -> weighted   | reduction=64.392% | CPU std=10.878
+wc=0.20 | raw        -> miss_rate  | reduction=63.762% | CPU std=10.878
+wc=0.20 | weighted   -> raw        | reduction=49.620% | CPU std=7.153
+wc=0.20 | weighted   -> weighted   | reduction=66.508% | CPU std=7.153
+wc=0.20 | weighted   -> miss_rate  | reduction=65.877% | CPU std=7.153
+wc=0.20 | miss_rate  -> raw        | reduction=49.602% | CPU std=7.218
+wc=0.20 | miss_rate  -> weighted   | reduction=66.436% | CPU std=7.218
+wc=0.20 | miss_rate  -> miss_rate  | reduction=65.907% | CPU std=7.218
+wc=0.70 | raw        -> raw        | reduction=49.077% | CPU std=3.968
+wc=0.70 | raw        -> weighted   | reduction=63.906% | CPU std=3.968
+wc=0.70 | raw        -> miss_rate  | reduction=63.303% | CPU std=3.968
+wc=0.70 | weighted   -> raw        | reduction=48.261% | CPU std=3.006
+wc=0.70 | weighted   -> weighted   | reduction=65.327% | CPU std=3.006
+wc=0.70 | weighted   -> miss_rate  | reduction=64.700% | CPU std=3.006
+wc=0.70 | miss_rate  -> raw        | reduction=48.308% | CPU std=3.006
+wc=0.70 | miss_rate  -> weighted   | reduction=65.268% | CPU std=3.006
+wc=0.70 | miss_rate  -> miss_rate  | reduction=64.722% | CPU std=3.006
+
+===== HOUR 186 =====
+wc=0.00 | raw        -> raw        | reduction=49.473% | CPU std=27.143
+wc=0.00 | raw        -> weighted   | reduction=58.606% | CPU std=27.143
+wc=0.00 | raw        -> miss_rate  | reduction=57.730% | CPU std=27.143
+wc=0.00 | weighted   -> raw        | reduction=48.089% | CPU std=28.600
+wc=0.00 | weighted   -> weighted   | reduction=60.728% | CPU std=28.600
+wc=0.00 | weighted   -> miss_rate  | reduction=59.904% | CPU std=28.600
+wc=0.00 | miss_rate  -> raw        | reduction=48.170% | CPU std=28.145
+wc=0.00 | miss_rate  -> weighted   | reduction=60.647% | CPU std=28.145
+wc=0.00 | miss_rate  -> miss_rate  | reduction=59.980% | CPU std=28.145
+wc=0.05 | raw        -> raw        | reduction=49.439% | CPU std=13.292
+wc=0.05 | raw        -> weighted   | reduction=58.607% | CPU std=13.292
+wc=0.05 | raw        -> miss_rate  | reduction=57.726% | CPU std=13.292
+wc=0.05 | weighted   -> raw        | reduction=47.658% | CPU std=9.143
+wc=0.05 | weighted   -> weighted   | reduction=60.685% | CPU std=9.143
+wc=0.05 | weighted   -> miss_rate  | reduction=59.879% | CPU std=9.143
+wc=0.05 | miss_rate  -> raw        | reduction=47.783% | CPU std=9.286
+wc=0.05 | miss_rate  -> weighted   | reduction=60.596% | CPU std=9.286
+wc=0.05 | miss_rate  -> miss_rate  | reduction=59.937% | CPU std=9.286
+wc=0.20 | raw        -> raw        | reduction=49.210% | CPU std=9.080
+wc=0.20 | raw        -> weighted   | reduction=58.581% | CPU std=9.080
+wc=0.20 | raw        -> miss_rate  | reduction=57.708% | CPU std=9.080
+wc=0.20 | weighted   -> raw        | reduction=47.144% | CPU std=6.911
+wc=0.20 | weighted   -> weighted   | reduction=60.528% | CPU std=6.911
+wc=0.20 | weighted   -> miss_rate  | reduction=59.729% | CPU std=6.911
+wc=0.20 | miss_rate  -> raw        | reduction=47.400% | CPU std=7.013
+wc=0.20 | miss_rate  -> weighted   | reduction=60.446% | CPU std=7.013
+wc=0.20 | miss_rate  -> miss_rate  | reduction=59.786% | CPU std=7.013
+wc=0.70 | raw        -> raw        | reduction=47.338% | CPU std=3.491
+wc=0.70 | raw        -> weighted   | reduction=57.347% | CPU std=3.491
+wc=0.70 | raw        -> miss_rate  | reduction=56.563% | CPU std=3.491
+wc=0.70 | weighted   -> raw        | reduction=46.012% | CPU std=3.475
+wc=0.70 | weighted   -> weighted   | reduction=59.301% | CPU std=3.475
+wc=0.70 | weighted   -> miss_rate  | reduction=58.490% | CPU std=3.475
+wc=0.70 | miss_rate  -> raw        | reduction=46.082% | CPU std=3.475
+wc=0.70 | miss_rate  -> weighted   | reduction=59.192% | CPU std=3.475
+wc=0.70 | miss_rate  -> miss_rate  | reduction=58.513% | CPU std=3.475
+
+===== CPU WEIGHT 0.00 =====
+
+Pressure reduction (%):
+evaluation_model    miss_rate      raw  weighted
+optimization_model                              
+miss_rate             59.2359  46.9553   59.7971
+raw                   56.9464  48.1500   57.6709
+weighted              59.1722  46.8839   59.8668
+
+Joint certified gap (%):
+evaluation_model    miss_rate     raw  weighted
+optimization_model                             
+miss_rate              0.2086  1.6544    0.3708
+raw                    5.6160  0.1227    5.6126
+weighted               0.3578  1.7454    0.1975
+
+CPU allocation std. dev.:
+optimization_model
+miss_rate    27.9442
+raw          26.7997
+weighted     28.1312
+
+Evaluation counts:
+evaluation_model    miss_rate  raw  weighted
+optimization_model                          
+miss_rate                   4    4         4
+raw                         4    4         4
+weighted                    4    4         4
+
+===== CPU WEIGHT 0.05 =====
+
+Pressure reduction (%):
+evaluation_model    miss_rate      raw  weighted
+optimization_model                              
+miss_rate             59.1940  46.5919   59.7487
+raw                   56.9397  48.1184   57.6697
+weighted              59.1441  46.5050   59.8246
+
+Joint certified gap (%):
+evaluation_model    miss_rate     raw  weighted
+optimization_model                             
+miss_rate              0.3445  2.1130    0.5154
+raw                    5.4576  0.2637    5.4373
+weighted               0.4527  2.2171    0.3351
+
+CPU allocation std. dev.:
+optimization_model
+miss_rate     8.9652
+raw          12.8593
+weighted      8.8164
+
+Evaluation counts:
+evaluation_model    miss_rate  raw  weighted
+optimization_model                          
+miss_rate                   4    4         4
+raw                         4    4         4
+weighted                    4    4         4
+
+===== CPU WEIGHT 0.20 =====
+
+Pressure reduction (%):
+evaluation_model    miss_rate      raw  weighted
+optimization_model                              
+miss_rate             59.0377  46.2952   59.5903
+raw                   56.8835  47.8942   57.5978
+weighted              58.9933  46.2006   59.6697
+
+Joint certified gap (%):
+evaluation_model    miss_rate     raw  weighted
+optimization_model                             
+miss_rate              0.6580  2.2238    0.8116
+raw                    4.8200  0.5857    4.8379
+weighted               0.7391  2.3264    0.6523
+
+CPU allocation std. dev.:
+optimization_model
+miss_rate    6.6208
+raw          8.9440
+weighted     6.5310
+
+Evaluation counts:
+evaluation_model    miss_rate  raw  weighted
+optimization_model                          
+miss_rate                   4    4         4
+raw                         4    4         4
+weighted                    4    4         4
+
+===== CPU WEIGHT 0.70 =====
+
+Pressure reduction (%):
+evaluation_model    miss_rate      raw  weighted
+optimization_model                              
+miss_rate             57.7683  45.0663   58.3321
+raw                   55.9651  46.0786   56.6224
+weighted              57.7402  45.0117   58.4167
+
+Joint certified gap (%):
+evaluation_model    miss_rate     raw  weighted
+optimization_model                             
+miss_rate              1.2182  1.6317    1.2840
+raw                    2.4753  1.1779    2.5334
+weighted               1.2405  1.6635    1.2234
+
+CPU allocation std. dev.:
+optimization_model
+miss_rate    3.0753
+raw          3.3979
+weighted     3.0655
+
+Evaluation counts:
+evaluation_model    miss_rate  raw  weighted
+optimization_model                          
+miss_rate                   4    4         4
+raw                         4    4         4
+weighted                    4    4         4

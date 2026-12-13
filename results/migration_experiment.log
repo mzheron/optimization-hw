@@ -1,0 +1,93 @@
+Compiling migration kernel...
+
+===== HOUR 162 =====
+Budget=     0 | moves=     0 | reduction=  0.0000% | J= 201959.9664
+Budget=    60 | moves=    60 | reduction= 19.5912% | J= 162393.5691
+Budget=   151 | moves=   151 | reduction= 31.8116% | J= 137713.3101
+Budget=   303 | moves=   303 | reduction= 40.5432% | J= 120078.9104
+Budget=   606 | moves=   606 | reduction= 47.2088% | J= 106617.1441
+Budget=  1213 | moves=  1213 | reduction= 53.4528% | J=  94006.7785
+Budget=  1820 | moves=  1820 | reduction= 56.8964% | J=  87051.9305
+Budget=  3034 | moves=  3034 | reduction= 60.6068% | J=  79558.4406
+Budget=  4552 | moves=  4552 | reduction= 62.7292% | J=  75271.9991
+Budget=  6069 | moves=  6069 | reduction= 63.6403% | J=  73432.1373
+Budget=  9104 | moves=  9104 | reduction= 64.1679% | J=  72366.4123
+Budget= 12139 | moves= 12139 | reduction= 64.2893% | J=  72121.2919
+Budget= 18208 | moves= 18208 | reduction= 64.3928% | J=  71912.3515
+Budget= 30348 | moves= 30348 | reduction= 64.4387% | J=  71819.5550
+Budget= 60696 | moves= 30526 | reduction= 64.4387% | J=  71819.5336
+Total sweep runtime: 14.855s
+
+===== HOUR 168 =====
+Budget=     0 | moves=     0 | reduction=  0.0000% | J= 121480.0394
+Budget=    60 | moves=    60 | reduction=  5.7816% | J= 114456.6036
+Budget=   151 | moves=   151 | reduction= 10.7699% | J= 108396.7236
+Budget=   303 | moves=   303 | reduction= 15.8735% | J= 102196.8643
+Budget=   606 | moves=   606 | reduction= 22.3583% | J=  94319.2273
+Budget=  1213 | moves=  1213 | reduction= 30.6516% | J=  84244.4177
+Budget=  1819 | moves=  1819 | reduction= 35.5170% | J=  78334.0072
+Budget=  3033 | moves=  3033 | reduction= 41.0189% | J=  71650.2483
+Budget=  4549 | moves=  4549 | reduction= 44.0693% | J=  67944.6269
+Budget=  6066 | moves=  6066 | reduction= 45.4200% | J=  66303.7870
+Budget=  9099 | moves=  9099 | reduction= 46.1741% | J=  65387.7372
+Budget= 12133 | moves= 12133 | reduction= 46.2720% | J=  65268.7690
+Budget= 18199 | moves= 18199 | reduction= 46.3283% | J=  65200.4161
+Budget= 30332 | moves= 26087 | reduction= 46.3433% | J=  65182.2186
+Budget= 60665 | moves= 26087 | reduction= 46.3433% | J=  65182.2186
+Total sweep runtime: 14.364s
+
+===== HOUR 180 =====
+Budget=     0 | moves=     0 | reduction=  0.0000% | J= 254428.9138
+Budget=    61 | moves=    61 | reduction= 21.7228% | J= 199159.7874
+Budget=   152 | moves=   152 | reduction= 34.6899% | J= 166167.6955
+Budget=   305 | moves=   305 | reduction= 43.3422% | J= 144153.6987
+Budget=   610 | moves=   610 | reduction= 49.7093% | J= 127954.1072
+Budget=  1220 | moves=  1220 | reduction= 55.3987% | J= 113478.6210
+Budget=  1830 | moves=  1830 | reduction= 58.4692% | J= 105666.3412
+Budget=  3050 | moves=  3050 | reduction= 61.8261% | J=  97125.3731
+Budget=  4575 | moves=  4575 | reduction= 63.8935% | J=  91865.4288
+Budget=  6100 | moves=  6100 | reduction= 64.9033% | J=  89296.0912
+Budget=  9150 | moves=  9150 | reduction= 65.6274% | J=  87453.7850
+Budget= 12200 | moves= 12200 | reduction= 65.8118% | J=  86984.5814
+Budget= 18300 | moves= 18300 | reduction= 65.9387% | J=  86661.7855
+Budget= 30500 | moves= 30500 | reduction= 66.0104% | J=  86479.3237
+Budget= 61000 | moves= 33200 | reduction= 66.0118% | J=  86475.6863
+Total sweep runtime: 14.479s
+
+===== HOUR 186 =====
+Budget=     0 | moves=     0 | reduction=  0.0000% | J= 166990.5341
+Budget=    60 | moves=    60 | reduction= 15.4866% | J= 141129.3286
+Budget=   152 | moves=   152 | reduction= 25.3875% | J= 124595.7488
+Budget=   304 | moves=   304 | reduction= 32.4650% | J= 112777.1386
+Budget=   608 | moves=   608 | reduction= 39.8460% | J= 100451.4328
+Budget=  1217 | moves=  1217 | reduction= 47.3758% | J=  87877.3963
+Budget=  1825 | moves=  1825 | reduction= 51.4169% | J=  81129.2503
+Budget=  3042 | moves=  3042 | reduction= 55.6605% | J=  74042.7272
+Budget=  4564 | moves=  4564 | reduction= 58.0349% | J=  70077.6846
+Budget=  6085 | moves=  6085 | reduction= 59.0547% | J=  68374.7479
+Budget=  9128 | moves=  9128 | reduction= 59.6697% | J=  67347.7731
+Budget= 12171 | moves= 12171 | reduction= 59.7979% | J=  67133.6901
+Budget= 18257 | moves= 18257 | reduction= 59.8849% | J=  66988.4768
+Budget= 30428 | moves= 29720 | reduction= 59.9303% | J=  66912.6220
+Budget= 60857 | moves= 29720 | reduction= 59.9303% | J=  66912.6220
+Total sweep runtime: 14.364s
+
+===== MEAN RESULTS =====
+
+                      migrations  migration_pct  improvement_pct  retained_benefit_pct  strong_gap_pct  cpu_std_pct  cache_std  bw_std
+requested_budget_pct                                                                                                                  
+0.00                        0.00         0.0000           0.0000                0.0000        153.7868      32.8735     4.1698  6.2320
+0.10                       60.25         0.0991          15.6456               25.3828        111.4998      32.8240     4.1375  4.9897
+0.25                      151.50         0.2492          25.6647               41.8406         84.7583      32.8435     4.0732  4.0473
+0.50                      303.75         0.4996          33.0560               54.1992         65.3845      32.7259     3.9677  3.2514
+1.00                      607.50         0.9991          39.7806               65.7634         48.3256      32.5051     3.6182  2.6910
+2.00                     1215.75         1.9994          46.7197               77.9449         31.1289      31.8940     3.0247  2.2465
+3.00                     1823.50         2.9990          50.5749               84.7482         21.6284      31.4708     2.5566  2.0612
+5.00                     3039.75         4.9992          54.7781               92.1909         11.3041      30.8072     1.8878  1.8680
+7.50                     4560.00         7.4994          57.1817               96.4296          5.3679      30.2508     1.3294  1.7665
+10.00                    6080.00         9.9993          58.2546               98.3179          2.7096      29.9892     0.9839  1.7146
+15.00                    9120.25        14.9993          58.9098               99.4591          1.0649      29.5444     0.7337  1.6590
+20.00                   12160.75        19.9998          59.0428               99.6822          0.7169      29.3888     0.6976  1.6344
+30.00                   18241.00        29.9994          59.1362               99.8368          0.4694      30.0295     0.6843  1.6131
+50.00                   29163.75        47.9594          59.1807               99.9088          0.3485      32.3985     0.6787  1.6023
+100.00                  29883.25        49.1393          59.1810               99.9093          0.3474      32.6392     0.6786  1.6022
